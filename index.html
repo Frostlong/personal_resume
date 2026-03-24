@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张三 - 全栈开发工程师</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">Home</a>
+            <ul class="nav-menu">
+                <li><a href="#hero">简介</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#education">教育</a></li>
+                <li><a href="#experience">经历</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img id="hero-avatar" src="" alt="头像" class="avatar">
+                <div class="hero-info">
+                    <h1 id="hero-name" class="name"></h1>
+                    <p id="hero-title" class="title"></p>
+                    <p id="hero-bio" class="bio"></p>
+                    <div class="social-links" id="hero-social"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技术栈展示 -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">技术栈</h2>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <h3>编程语言</h3>
+                    <div id="skills-languages" class="skill-tags"></div>
+                </div>
+                <div class="skill-category">
+                    <h3>框架</h3>
+                    <div id="skills-frameworks" class="skill-tags"></div>
+                </div>
+                <div class="skill-category">
+                    <h3>工具</h3>
+                    <div id="skills-tools" class="skill-tags"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经验 -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">项目经验</h2>
+            <div id="projects-list" class="projects-list"></div>
+        </div>
+    </section>
+
+    <!-- 教育背景 -->
+    <section id="education" class="education section">
+        <div class="container">
+            <h2 class="section-title">教育背景</h2>
+            <div id="education-list" class="education-list"></div>
+        </div>
+    </section>
+
+    <!-- 工作/实习经历 -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title">工作经历</h2>
+            <div id="experience-list" class="experience-list"></div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">邮箱</span>
+                        <a id="contact-email" href=""></a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">电话</span>
+                        <span id="contact-phone"></span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">地址</span>
+                        <span id="contact-location"></span>
+                    </div>
+                </div>
+                <div class="contact-social" id="contact-social"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> <span id="footer-name"></span>. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
